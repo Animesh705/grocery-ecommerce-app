@@ -158,9 +158,9 @@ app.jwt.secret=change-this-jwt-secret-key-change-this-jwt-secret-key
 app.jwt.expiration-millis=86400000
 app.cookie.secure=false
 app.cors.allowed-origins=http://localhost:3000,http://localhost:5173
-cloudinary.cloud-name=dcgawo4va
-cloudinary.api-key=639851736954551
-cloudinary.api-secret=...
+cloudinary.cloud-name=
+cloudinary.api-key=
+cloudinary.api-secret=
 ```
 
 ## Build And Verify
